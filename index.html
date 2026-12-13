@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sahil Security Service - Complete Security &amp; Manpower Solutions</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Montserrat:wght@700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-container": "#b20000",
+                        "surface": "#f9f9ff",
+                        "surface-container": "#e7eeff",
+                        "primary-fixed": "#ffdad4",
+                        "on-error": "#ffffff",
+                        "on-background": "#111c2d",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed-dim": "#b9c7e4",
+                        "on-secondary-fixed": "#0d1c32",
+                        "on-primary-container": "#ffbdb2",
+                        "surface-bright": "#f9f9ff",
+                        "on-secondary-fixed-variant": "#39475f",
+                        "inverse-on-surface": "#ecf1ff",
+                        "outline": "#916f6a",
+                        "tertiary-container": "#4a586d",
+                        "secondary-fixed": "#d6e3ff",
+                        "on-primary-fixed-variant": "#930000",
+                        "secondary": "#515f78",
+                        "on-primary-fixed": "#410000",
+                        "on-error-container": "#93000a",
+                        "surface-tint": "#bd0f07",
+                        "on-secondary-container": "#55637d",
+                        "error": "#ba1a1a",
+                        "on-surface": "#111c2d",
+                        "on-tertiary-fixed-variant": "#3a485c",
+                        "inverse-primary": "#ffb4a8",
+                        "surface-container-high": "#dee8ff",
+                        "on-secondary": "#ffffff",
+                        "surface-variant": "#d8e3fb",
+                        "surface-container-highest": "#d8e3fb",
+                        "on-tertiary-fixed": "#0d1c2f",
+                        "inverse-surface": "#263143",
+                        "outline-variant": "#e6bdb7",
+                        "primary": "#860000",
+                        "tertiary-fixed": "#d5e3fd",
+                        "primary-fixed-dim": "#ffb4a8",
+                        "tertiary": "#334155",
+                        "on-primary": "#ffffff",
+                        "on-surface-variant": "#5c403b",
+                        "secondary-container": "#d2e0fe",
+                        "error-container": "#ffdad6",
+                        "on-tertiary": "#ffffff",
+                        "background": "#f9f9ff",
+                        "tertiary-fixed-dim": "#b9c7e0",
+                        "on-tertiary-container": "#c0cee7",
+                        "surface-dim": "#cfdaf2",
+                        "surface-container-low": "#f0f3ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "stack-lg": "32px",
+                        "stack-sm": "8px",
+                        "container-max": "1280px",
+                        "margin-mobile": "16px",
+                        "stack-md": "16px",
+                        "section-gap-md": "80px",
+                        "section-gap-lg": "120px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "display-lg": ["Montserrat"],
+                        "display-lg-mobile": ["Montserrat"],
+                        "headline-md": ["Montserrat"],
+                        "label-bold": ["Inter"],
+                        "headline-sm": ["Montserrat"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "display-lg": ["56px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "display-lg-mobile": ["36px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "800" }],
+                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "700" }],
+                        "label-bold": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-sm": ["24px", { "lineHeight": "1.4", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased selection:bg-primary-container selection:text-white">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-white/95 dark:bg-inverse-surface/95 backdrop-blur-md border-b border-outline-variant dark:border-outline shadow-sm">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-margin-mobile md:px-gutter h-20">
+<a class="flex items-center gap-3" href="#home">
+<img alt="Sahil Security Logo" class="h-12 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYHtQIdoeWIT1SY0TikgvaWQz21ozUc9oKn6A2bnuShhoo8oUuKLKWYW4clVoy_i0axj8U26spQ9UHV6A49aePDz7PhGUprH-msc1sPIF9zkfAaOx388BOasFDfUmMIS2HgGaCjWlb0RpBWPuVxPFe71xxS2ha96wg1T1EEebemHm1tN_pZaEbx_2ch84JQxkvwRkE49e_5L8jKUpt6A0GYwUYWD-HH-EYYH7qdRrAr5so4PSUHmTA7A4lbXopb07U_w"/>
+<div class="font-display-lg-mobile md:font-display-lg text-xl md:text-3xl font-extrabold text-primary dark:text-inverse-primary tracking-tight">
+                    SAHIL SECURITY
+                </div>
+</a>
+<nav class="hidden lg:flex gap-8">
+<a class="text-primary dark:text-inverse-primary border-b-2 border-primary font-body-md text-sm uppercase tracking-wider font-semibold active:scale-95 transition-transform" href="#home">Home</a>
+<a class="text-secondary dark:text-secondary-fixed hover:text-primary dark:hover:text-inverse-primary font-body-md text-sm uppercase tracking-wider font-semibold transition-colors duration-200 hover:opacity-80 active:scale-95 transition-transform" href="#about">About</a>
+<a class="text-secondary dark:text-secondary-fixed hover:text-primary dark:hover:text-inverse-primary font-body-md text-sm uppercase tracking-wider font-semibold transition-colors duration-200 hover:opacity-80 active:scale-95 transition-transform" href="#services">Services</a>
+<a class="text-secondary dark:text-secondary-fixed hover:text-primary dark:hover:text-inverse-primary font-body-md text-sm uppercase tracking-wider font-semibold transition-colors duration-200 hover:opacity-80 active:scale-95 transition-transform" href="#credentials">Credentials</a>
+<a class="text-secondary dark:text-secondary-fixed hover:text-primary dark:hover:text-inverse-primary font-body-md text-sm uppercase tracking-wider font-semibold transition-colors duration-200 hover:opacity-80 active:scale-95 transition-transform" href="#gallery">Gallery</a>
+<a class="text-secondary dark:text-secondary-fixed hover:text-primary dark:hover:text-inverse-primary font-body-md text-sm uppercase tracking-wider font-semibold transition-colors duration-200 hover:opacity-80 active:scale-95 transition-transform" href="#contact">Contact</a>
+</nav>
+<div class="flex items-center gap-3">
+<a href="tel:+919893895365" class="bg-primary text-white font-label-bold text-label-bold px-4 md:px-6 py-2.5 rounded hover:bg-primary-container transition-colors shadow-sm active:scale-95 items-center gap-2 hidden sm:flex">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">call</span>
+  Call Now
+</a>
+<!-- Hamburger button for mobile -->
+<button id="mobileMenuBtn" class="lg:hidden flex flex-col justify-center items-center w-10 h-10 gap-1.5 rounded-md hover:bg-surface-container transition-colors" aria-label="Open menu">
+  <span class="block w-6 h-0.5 bg-primary transition-all duration-300" id="bar1"></span>
+  <span class="block w-6 h-0.5 bg-primary transition-all duration-300" id="bar2"></span>
+  <span class="block w-6 h-0.5 bg-primary transition-all duration-300" id="bar3"></span>
+</button>
+</div>
+</div>
+<!-- Mobile Menu Dropdown -->
+<div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-outline-variant shadow-lg">
+  <div class="flex flex-col px-6 py-4 gap-4">
+    <a class="text-primary font-body-md text-sm uppercase tracking-wider font-semibold py-2 border-b border-outline-variant/30" href="#home" onclick="closeMobileMenu()">Home</a>
+    <a class="text-secondary font-body-md text-sm uppercase tracking-wider font-semibold py-2 border-b border-outline-variant/30" href="#about" onclick="closeMobileMenu()">About</a>
+    <a class="text-secondary font-body-md text-sm uppercase tracking-wider font-semibold py-2 border-b border-outline-variant/30" href="#services" onclick="closeMobileMenu()">Services</a>
+    <a class="text-secondary font-body-md text-sm uppercase tracking-wider font-semibold py-2 border-b border-outline-variant/30" href="#credentials" onclick="closeMobileMenu()">Credentials</a>
+    <a class="text-secondary font-body-md text-sm uppercase tracking-wider font-semibold py-2 border-b border-outline-variant/30" href="#gallery" onclick="closeMobileMenu()">Gallery</a>
+    <a class="text-secondary font-body-md text-sm uppercase tracking-wider font-semibold py-2" href="#contact" onclick="closeMobileMenu()">Contact</a>
+    <a href="tel:+919893895365" class="bg-primary text-white font-label-bold text-label-bold px-6 py-3 rounded text-center flex items-center justify-center gap-2 mt-2">
+      <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">call</span> Call Now
+    </a>
+  </div>
+</div>
+<script>
+  var mobileMenuBtn = document.getElementById('mobileMenuBtn');
+  var mobileMenu = document.getElementById('mobileMenu');
+  var bar1 = document.getElementById('bar1');
+  var bar2 = document.getElementById('bar2');
+  var bar3 = document.getElementById('bar3');
+  var menuOpen = false;
+
+  function closeMobileMenu() {
+    mobileMenu.classList.add('hidden');
+    bar1.style.transform = '';
+    bar2.style.opacity = '1';
+    bar3.style.transform = '';
+    menuOpen = false;
+  }
+
+  mobileMenuBtn.addEventListener('click', function () {
+    menuOpen = !menuOpen;
+    if (menuOpen) {
+      mobileMenu.classList.remove('hidden');
+      bar1.style.transform = 'rotate(45deg) translate(5px, 5px)';
+      bar2.style.opacity = '0';
+      bar3.style.transform = 'rotate(-45deg) translate(5px, -5px)';
+    } else {
+      closeMobileMenu();
+    }
+  });
+</script>
+</header>
+<!-- Hero Section -->
+<section class="relative pt-32 pb-section-gap-lg min-h-[90vh] flex items-center justify-center overflow-hidden" id="home">
+<style>
+  /* Hero Carousel */
+  .hero-slide {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+    transform: scale(1);
+    animation: heroZoom 3s ease-in-out infinite alternate;
+  }
+  .hero-slide.active {
+    opacity: 1;
+  }
+  @keyframes heroZoom {
+    0%   { transform: scale(1); }
+    100% { transform: scale(1.06); }
+  }
+
+  /* Dot indicators */
+  .hero-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.45);
+    border: 2px solid rgba(255,255,255,0.7);
+    cursor: pointer;
+    transition: background 0.3s, transform 0.3s;
+    display: inline-block;
+  }
+  .hero-dot.active {
+    background: #fff;
+    transform: scale(1.3);
+  }
+</style>
+
+<div class="absolute inset-0 z-0 overflow-hidden">
+  <!-- Image Carousel -->
+  <div class="absolute inset-0" id="heroCarousel">
+    <div class="hero-slide active" style="background-image: url('1653340670811.png');"></div>
+    <div class="hero-slide" style="background-image: url('1653341123648.png');"></div>
+    <div class="hero-slide" style="background-image: url('1653341199834.png');"></div>
+    <div class="hero-slide" style="background-image: url('1765361500069.jpg');"></div>
+  </div>
+  <div class="absolute inset-0 bg-on-background/80 mix-blend-multiply"></div>
+  <div class="absolute inset-0 bg-gradient-to-b from-on-background/60 via-transparent to-background"></div>
+
+  <!-- Dot indicators -->
+  <div class="absolute bottom-6 left-1/2 -translate-x-1/2 flex gap-3 z-20" id="heroDots">
+    <span class="hero-dot active" onclick="goToSlide(0)"></span>
+    <span class="hero-dot" onclick="goToSlide(1)"></span>
+    <span class="hero-dot" onclick="goToSlide(2)"></span>
+    <span class="hero-dot" onclick="goToSlide(3)"></span>
+  </div>
+</div>
+
+<script>
+  (function () {
+    var slides = document.querySelectorAll('#heroCarousel .hero-slide');
+    var dots   = document.querySelectorAll('#heroDots .hero-dot');
+    var current = 0;
+    var timer;
+
+    function goToSlide(n) {
+      slides[current].classList.remove('active');
+      dots[current].classList.remove('active');
+      current = (n + slides.length) % slides.length;
+      slides[current].classList.add('active');
+      dots[current].classList.add('active');
+      resetTimer();
+    }
+
+    function nextSlide() { goToSlide(current + 1); }
+
+    function resetTimer() {
+      clearInterval(timer);
+      timer = setInterval(nextSlide, 3000);
+    }
+
+    // expose globally so dot onclick works
+    window.goToSlide = goToSlide;
+
+    resetTimer();
+  })();
+</script>
+<div class="relative z-10 max-w-container-max mx-auto px-margin-mobile md:px-gutter text-center flex flex-col items-center">
+
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-white mb-6 max-w-4xl mx-auto drop-shadow-lg leading-tight">
+                Complete Security &amp; <br/>
+<span class="text-primary-fixed-dim">Manpower Solutions</span>
+</h1>
+<p class="font-body-lg text-body-lg text-surface-container-low max-w-2xl mx-auto mb-10 opacity-90">
+                Providing trusted security services for corporate, residential, and industrial clients since 1990—with trained personnel, 24/7 support, and uncompromising reliability.
+            </p>
+<div class="flex flex-wrap justify-center gap-4">
+<a class="bg-primary text-white font-label-bold text-label-bold px-8 py-4 rounded hover:bg-primary-container transition-colors shadow-lg active:scale-95 flex items-center gap-2" href="#contact">
+<span class="material-symbols-outlined">shield</span>
+                    Request a Quote
+                </a>
+<a class="bg-white/10 text-white border border-white/20 font-label-bold text-label-bold px-8 py-4 rounded hover:bg-white/20 transition-colors backdrop-blur-md active:scale-95" href="#services">
+                    Explore Services
+                </a>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="py-section-gap-md bg-surface" id="about">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-4">About Sahil Security</h2>
+<div class="w-16 h-1 bg-primary rounded-full mb-6"></div>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6">
+                        Under the visionary leadership of our Managing Director, <strong>Mr. Pankaj Sharma</strong>, Sahil Security Service has established itself as a paragon of vigilance and trust. With over 33+ years of excellence in the security domain, we have continuously evolved to meet the dynamic challenges of modern protection.
+                    </p>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">
+                        Our commitment goes beyond simply providing manpower. We deliver peace of mind through meticulously trained personnel, rigorous protocols, and an unyielding dedication to safeguarding our clients' assets, operations, and people.
+                    </p>
+<div class="grid grid-cols-2 gap-6">
+<div class="border-l-2 border-primary pl-4">
+<div class="font-headline-sm text-primary mb-1">1990</div>
+<div class="font-label-bold text-secondary">Established</div>
+</div>
+<div class="border-l-2 border-primary pl-4">
+<div class="font-headline-sm text-primary mb-1">33+</div>
+<div class="font-label-bold text-secondary">Years Experience</div>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -inset-4 bg-primary/5 rounded-2xl transform rotate-3"></div>
+<img alt="Sahil Security Team" class="relative rounded-xl shadow-xl w-full object-cover aspect-[4/3]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8UfY0dXFc_Cb72rTGd8k2MTatIbS3iuKhSv-wxVIBsR7li1rgTUuNJGYRiX9f0y0X5J5b3zTbgkLgQVjyw9sjKRsjzyahjv5EvIqy_srxId-5xrsBq-p8fLPZztYcPrO5b6hli_IUv_HCSW3TD3kZ1P_wybAkv94U1OAs1dHZcJ6vqys3vCyn1ljVaRk-IxwYCKFLu7M4diMLCrWtAmmfIKtyANFmyPem7TFw81d5lGFCapmM7k3ix79c8HoauA4XqA"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-section-gap-md bg-surface-container-low" id="services">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-4">Our Elite Services</h2>
+<div class="w-24 h-1 bg-primary mx-auto rounded-full mb-6"></div>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                    Deploying highly trained personnel and tactical solutions tailored to your specific security requirements.
+                </p>
+</div>
+
+<!-- Services Columns -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+
+  <!-- 1. Security Guard -->
+  <div class="flex flex-col items-center text-center bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-lg border border-outline-variant/30 hover:border-primary/40 transition-all duration-300 group">
+    <div class="w-full h-48 overflow-hidden">
+      <img src="1653340877274.png" alt="Security Guard" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"/>
+    </div>
+    <div class="p-5">
+      <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-3 mx-auto group-hover:bg-primary/20 transition-colors">
+        <span class="material-symbols-outlined text-primary text-2xl" style="font-variation-settings:'FILL' 1;">security</span>
+      </div>
+      <h3 class="font-headline-sm text-on-surface mb-2">Security Guard</h3>
+      <div class="w-8 h-0.5 bg-primary rounded-full mb-3 mx-auto"></div>
+      <p class="font-body-md text-body-md text-on-surface-variant text-sm">Trained guards for residential, corporate, and industrial premises round the clock.</p>
+    </div>
+  </div>
+
+  <!-- 2. Gun Men -->
+  <div class="flex flex-col items-center text-center bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-lg border border-outline-variant/30 hover:border-primary/40 transition-all duration-300 group">
+    <div class="w-full h-48 overflow-hidden">
+      <img src="1653340998218.png" alt="Gun Men" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"/>
+    </div>
+    <div class="p-5">
+      <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-3 mx-auto group-hover:bg-primary/20 transition-colors">
+        <span class="material-symbols-outlined text-primary text-2xl" style="font-variation-settings:'FILL' 1;">local_police</span>
+      </div>
+      <h3 class="font-headline-sm text-on-surface mb-2">Gun Men</h3>
+      <div class="w-8 h-0.5 bg-primary rounded-full mb-3 mx-auto"></div>
+      <p class="font-body-md text-body-md text-on-surface-variant text-sm">Licensed armed personnel for high-risk locations, VIP protection, and cash transit.</p>
+    </div>
+  </div>
+
+  <!-- 3. Personal Guard -->
+  <div class="flex flex-col items-center text-center bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-lg border border-outline-variant/30 hover:border-primary/40 transition-all duration-300 group">
+    <div class="w-full h-48 overflow-hidden">
+      <img src="1653341283198.jpg" alt="Personal Guard" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"/>
+    </div>
+    <div class="p-5">
+      <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-3 mx-auto group-hover:bg-primary/20 transition-colors">
+        <span class="material-symbols-outlined text-primary text-2xl" style="font-variation-settings:'FILL' 1;">person_pin</span>
+      </div>
+      <h3 class="font-headline-sm text-on-surface mb-2">Personal Guard</h3>
+      <div class="w-8 h-0.5 bg-primary rounded-full mb-3 mx-auto"></div>
+      <p class="font-body-md text-body-md text-on-surface-variant text-sm">Dedicated close-protection for individuals, executives, and families requiring personal security.</p>
+    </div>
+  </div>
+
+  <!-- 4. Security Officer -->
+  <div class="flex flex-col items-center text-center bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-lg border border-outline-variant/30 hover:border-primary/40 transition-all duration-300 group">
+    <div class="w-full h-48 overflow-hidden">
+      <img src="1653370871714.png" alt="Security Officer" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"/>
+    </div>
+    <div class="p-5">
+      <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-3 mx-auto group-hover:bg-primary/20 transition-colors">
+        <span class="material-symbols-outlined text-primary text-2xl" style="font-variation-settings:'FILL' 1;">verified_user</span>
+      </div>
+      <h3 class="font-headline-sm text-on-surface mb-2">Security Officer</h3>
+      <div class="w-8 h-0.5 bg-primary rounded-full mb-3 mx-auto"></div>
+      <p class="font-body-md text-body-md text-on-surface-variant text-sm">Senior-level officers managing security operations, access control, and site supervision.</p>
+    </div>
+  </div>
+
+  <!-- 5. Bouncer -->
+  <div class="flex flex-col items-center text-center bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-lg border border-outline-variant/30 hover:border-primary/40 transition-all duration-300 group">
+    <div class="w-full h-48 overflow-hidden">
+      <img src="1765361500069.jpg" alt="Bouncer" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"/>
+    </div>
+    <div class="p-5">
+      <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-3 mx-auto group-hover:bg-primary/20 transition-colors">
+        <span class="material-symbols-outlined text-primary text-2xl" style="font-variation-settings:'FILL' 1;">sports_martial_arts</span>
+      </div>
+      <h3 class="font-headline-sm text-on-surface mb-2">Bouncer</h3>
+      <div class="w-8 h-0.5 bg-primary rounded-full mb-3 mx-auto"></div>
+      <p class="font-body-md text-body-md text-on-surface-variant text-sm">Trained bouncers for events, clubs, and venues ensuring crowd control and entry management.</p>
+    </div>
+  </div>
+
+</div>
+
+</div>
+</section>
+<!-- Credentials Section -->
+<section class="py-section-gap-md bg-inverse-surface text-white" id="credentials">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div class="order-2 lg:order-1">
+<img alt="Office Context" class="rounded-xl shadow-2xl w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0u9Isy-le8vgx7fxCuRlUF_96dRLgURV5T2bZZruJd4HOlEIDc8hDBpKQOrizxCFancOaL8teEyjV-cVlhy8axit4N7-OPjn8R_GO8cIqamF0HxmUEs1yJnp5eNbNRFvLaXXLrTGsrB-Fd5hbaGqS4heYzKmb3qvFSmbNWqjrLx7qEkzY-cYWnLvvSTfs193ZP-cFRSnAQmZ7lJXOP5WSVMt_Qjl6zcAeNcbUqRvVIqTmqdpOks-omwSyDCsZ90LCJg"/>
+</div>
+<div class="order-1 lg:order-2">
+<h2 class="font-headline-md text-headline-md mb-4 text-white">Verified Authority</h2>
+<div class="w-16 h-1 bg-primary rounded-full mb-6"></div>
+<p class="font-body-lg text-body-lg text-surface-container-low mb-8 opacity-90">
+                        Our operations are built on a foundation of strict compliance and verified credentials. We maintain the highest standards of regulatory adherence to ensure absolute reliability.
+                    </p>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<div class="bg-primary/20 p-3 rounded-lg text-primary-fixed">
+<span class="material-symbols-outlined text-3xl">workspace_premium</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-lg text-white mb-1">ISO 9001:2015 Certified</h4>
+<p class="text-surface-variant/70 text-sm">Certificate No: AQC2103395</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="bg-primary/20 p-3 rounded-lg text-primary-fixed">
+<span class="material-symbols-outlined text-3xl">account_balance</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-lg text-white mb-1">Registered Entity</h4>
+<p class="text-surface-variant/70 text-sm">PAN: AAYCS7624R | GST: 23AAYCS7624R</p>
+</div>
+</div>
+
+<!-- Download Documents -->
+<div class="pt-4 border-t border-white/10">
+<h4 class="font-label-bold text-sm text-surface-variant/70 uppercase tracking-wider mb-4">Official Documents</h4>
+<div class="flex flex-col gap-3">
+<a href="1687009516016.pdf" download="Certificate_of_Incorporation_Sahil_Security.pdf"
+   class="flex items-center gap-3 bg-primary/20 hover:bg-primary/40 border border-primary/40 hover:border-primary text-white px-5 py-3 rounded-lg transition-all duration-200 group">
+  <span class="material-symbols-outlined text-primary-fixed text-2xl" style="font-variation-settings:'FILL' 1;">picture_as_pdf</span>
+  <div class="text-left flex-1">
+    <div class="font-label-bold text-sm text-white">Certificate of Incorporation</div>
+    <div class="text-surface-variant/60 text-xs">Government of India — Ministry of Corporate Affairs</div>
+  </div>
+  <span class="material-symbols-outlined text-primary-fixed group-hover:translate-y-0.5 transition-transform">download</span>
+</a>
+<a href="1687009548165.pdf" download="Client_List_Sahil_Security.pdf"
+   class="flex items-center gap-3 bg-primary/20 hover:bg-primary/40 border border-primary/40 hover:border-primary text-white px-5 py-3 rounded-lg transition-all duration-200 group">
+  <span class="material-symbols-outlined text-primary-fixed text-2xl" style="font-variation-settings:'FILL' 1;">picture_as_pdf</span>
+  <div class="text-left flex-1">
+    <div class="font-label-bold text-sm text-white">List of Client Companies</div>
+    <div class="text-surface-variant/60 text-xs">35+ Companies — Services Provided</div>
+  </div>
+  <span class="material-symbols-outlined text-primary-fixed group-hover:translate-y-0.5 transition-transform">download</span>
+</a>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery Section -->
+<section class="py-section-gap-md bg-surface" id="gallery">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+<div class="text-center mb-12">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-4">Operational Gallery</h2>
+<div class="w-24 h-1 bg-primary mx-auto rounded-full mb-6"></div>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                    A glimpse into our diverse security deployments and highly trained personnel across various sectors.
+                </p>
+</div>
+<div class="columns-1 sm:columns-2 lg:columns-3 xl:columns-4 gap-4 space-y-4">
+<img alt="Gallery Image" class="w-full rounded-lg shadow-sm hover:shadow-md transition-shadow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAT8JB2zGblYCalk7b1tCP26FetAGCKwZlOdjfH_J7B0lrYiBgNR_ReYlNXJ8CxNH0hiI7aR4OoIc51btGWzE3Z9zP3b9XOdNPrbpeaCVXuBPcB7vXCPVIfjl9oPQRYaEXOofo4T5aZbvorg4TBkHxwNyvgEhmaJ0jkb5w4nENrD3W6EoV7cY4MQgMq2VbPzzc-xg0Xw6m0NYj0BuI2KKufdQ7fVESjpnnI4yuaxmwtxVaH7bujl9A94E_L7hPfYo8Ptw"/>
+<img alt="Gallery Image" class="w-full rounded-lg shadow-sm hover:shadow-md transition-shadow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtoPIPojRfJyjknb6h5vBdOhhzkubpEjEEYQTOFRSkuaoz6otv6ockg9hLRe6F8FY9eyA11EgNSO4QkAX10W34dYJvuFzXM5TovVJksV6YTNv3PeOw6UlfXDkQf3fgFbOJpxObwbcL4NeyTI4rx9qluaZfpQ_khd1Gh-xLJCUKvMkbAo_UuQNrjRbRkEzBZRSKNozJ4tCTE3VNuljJoQ1iH0NPqDE-MorQvVpsGT6iYevAtgAu3gYf-5CXWjgwNrp8RQ"/>
+<img alt="Gallery Image" class="w-full rounded-lg shadow-sm hover:shadow-md transition-shadow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTxGhIoTWtRZtt00m60K3yYfZ7WUbxWD7oSH2rmzx_5CXWfIYcHeXQb9ivVWNVOnilJ9D0EMBwPOM70VG07tEgZCLrc8OasLrFJndKhRgk4mbc9_AldcorYf0I_KpWbEdyhcvbI0ze-p8_YbMdG-G-BTM7g08xQ1uAe1sZySfGTdaw6EAYXGjIE0AdT6dOZM79owwfVZxy8sT8JPIp042pGLFG5iQZ3dU9Dt22UnvHFt28tbQjNC55NAScli4wBrO24A"/>
+<img alt="Gallery Image" class="w-full rounded-lg shadow-sm hover:shadow-md transition-shadow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGcYdUPDlWgkfauWaX_BNQCIDgapxonPVps-omthFk0oLAGsXHPthD-msDRbNE5iSP638peiTDH8V1Gj2ny2cwVUdZxM2K_HWhnpsVo01GUkd9_OiiHzhQOtEieDJP7a1Q_vQIvWImlKC7P0fcYAgSSIBsYt_s3NvHFCW2dkhnVDHc60oTs3R0ST8-E0-GJaSJbVbRIBJP3kseqAHGmUGI4-CD2FTX_-8-7Nia0mZojF4WKba5Re6ZWXCiiMZeXsuyEw"/>
+<img alt="Gallery Image" class="w-full rounded-lg shadow-sm hover:shadow-md transition-shadow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnA28dZWhqWTPwiI9Wu87taE6mz1_uso7NX-uXKOzL2ZLVZiNSmdyVtrZPd3VyMuVRAu8c7VvJVM0vbPtS_KatQrqCUTwvysc5ZGNzBiQNJboIRseWmqS9Pn31WzkOJ0UiNn121ttiZ69TbiEp7A9pUN3rpEkivVGEl9rtV0vYfzQ6QUSc9D-HmMfcGs70_7yrVtvpVupzSuQtqBjy9qsBNzfcafmBdvWzScL3mqU2fjFhx6oROaaMPtDQ-bfNs7LS2A"/>
+<img alt="Gallery Image" class="w-full rounded-lg shadow-sm hover:shadow-md transition-shadow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsVw8n7VxjbcxbEFqYwym3u2o0V1DkfnpQ0IRVX7GZEGwtrQVCSKjUpzfmRnTwcz4sDtN1DpVC263FyU3OvFfy4BHtiry-2ZUNRsFlJzMC7R6TWUoksXj1RvcHUNOJvFo1rUylvBxzSLx1RXAivZ0dGJMOv8NWWLSE8xoTllEbaTHJXYhQgYfisCxB2-KqegfPgbW0nbSb6XbK6gOEwMJXSYW90eqUGeiWzP3aLWUaP4xvnbyRlm7Z-CKWTwSgRVuowg"/>
+<img alt="Gallery Image" class="w-full rounded-lg shadow-sm hover:shadow-md transition-shadow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUwtL59YH-pURbdm4dYknU4j7WAe67k-jfv6QLNH2UFMx0aMGIO5-eVCdVUrTs-W3soS_VBJgpua6F4LYlNZUBjCh2t7mZWK1mV8in4rAvNHQff6l9pS7Wt2hDhSd4XIVqWzu_XPY8GoDm9Vrd3N1_au7BmtAlGoiCg_lFN_USWCkvuE2aRgBdqbuidp7zzEP2DhJeLa49vFIh4wgpy-Xe55wvNkF56jWy_B6tSijIqdVU8xkzMkcVmRHlT6osg_t9Dw"/>
+<img alt="Gallery Image" class="w-full rounded-lg shadow-sm hover:shadow-md transition-shadow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5WGTCzh_76IVwA5sFckOEAY6QYHArzX848DxlFPGHvoB2UXE9gw1iN1ZeF-YgbaJR0MGe-TX6oAWJp7ZO9uHSjeho0_y8qVLC3Opmqd7l2LOBOPTJSWAtIfMRjB1jGmxhRj90GETLdyGCN-Zohd94OIOhNk5kWeu-r7k_gKekQbDNjAgp0pXDXdkjEybd9xwzYpYgNl3PEAszVKzqmMKXNtLSswLVU4U2xfPK7k6Ml_VTcTVmsa73BIZ4FYeoOnd32Q"/>
+<img alt="Gallery Image" class="w-full rounded-lg shadow-sm hover:shadow-md transition-shadow" src="1765361599566.jpg"/>
+<img alt="Gallery Image" class="w-full rounded-lg shadow-sm hover:shadow-md transition-shadow" src="1765360070925.jpg"/>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-section-gap-md bg-surface-container-low border-t border-outline-variant/20" id="contact">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 bg-white rounded-2xl shadow-xl overflow-hidden border border-outline-variant/30">
+<div class="bg-inverse-surface p-10 text-white flex flex-col justify-between relative overflow-hidden">
+<div class="absolute -top-24 -right-24 w-64 h-64 bg-primary/20 rounded-full blur-3xl"></div>
+<div class="relative z-10">
+<h3 class="font-headline-md text-3xl mb-4">Get in Touch</h3>
+<p class="text-surface-variant/80 mb-8">Secure your assets with the best in the business. Contact us for a comprehensive security assessment.</p>
+<div class="space-y-6">
+<a href="https://maps.google.com/?q=H.I.G+206+Duplex+Shanti+Vihar+Coloney+Makronia+Sagar+Madhya+Pradesh+470004" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 hover:opacity-80 transition-opacity cursor-pointer group">
+<div class="bg-primary/20 p-3 rounded-full text-primary-fixed group-hover:bg-primary/30 transition-colors">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<h5 class="font-label-bold text-sm text-surface-variant/70 uppercase">Head Office</h5>
+<p class="font-body-md group-hover:underline">H.I.G - 206 Duplex Shanti Vihar Coloney, Makronia Sagar, Madhya Pradesh, 470004</p>
+</div>
+</a>
+<a href="tel:+919893895365" class="flex items-center gap-4 hover:opacity-80 transition-opacity cursor-pointer group">
+<div class="bg-primary/20 p-3 rounded-full text-primary-fixed group-hover:bg-primary/30 transition-colors">
+<span class="material-symbols-outlined">call</span>
+</div>
+<div>
+<h5 class="font-label-bold text-sm text-surface-variant/70 uppercase">Phone &amp; WhatsApp</h5>
+<p class="font-body-md group-hover:underline">+91-9893895365</p>
+</div>
+</a>
+<a href="mailto:pankajsharma181264@gmail.com" class="flex items-center gap-4 hover:opacity-80 transition-opacity cursor-pointer group">
+<div class="bg-primary/20 p-3 rounded-full text-primary-fixed group-hover:bg-primary/30 transition-colors">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div>
+<h5 class="font-label-bold text-sm text-surface-variant/70 uppercase">Email</h5>
+<p class="font-body-md group-hover:underline">pankajsharma181264@gmail.com</p>
+</div>
+</a>
+</div>
+</div>
+</div>
+<div class="p-10">
+<h3 class="font-headline-md text-2xl text-on-surface mb-6">Request a Quote</h3>
+<form class="space-y-4">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div>
+<label class="block font-label-bold text-on-surface-variant mb-1" for="name">Full Name</label>
+<input class="w-full bg-surface-container-low border border-outline-variant rounded-md px-4 py-2 focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all" id="name" placeholder="John Doe" type="text"/>
+</div>
+<div>
+<label class="block font-label-bold text-on-surface-variant mb-1" for="phone">Phone Number</label>
+<input class="w-full bg-surface-container-low border border-outline-variant rounded-md px-4 py-2 focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all" id="phone" placeholder="+91" type="tel"/>
+</div>
+</div>
+<div>
+<label class="block font-label-bold text-on-surface-variant mb-1" for="service">Required Service</label>
+<select class="w-full bg-surface-container-low border border-outline-variant rounded-md px-4 py-2 focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all" id="service">
+<option>Security Guards</option>
+<option>Armed Gunmen</option>
+<option>Bouncers &amp; Escorts</option>
+<option>Housekeeping</option>
+<option>Other Services</option>
+</select>
+</div>
+<div>
+<label class="block font-label-bold text-on-surface-variant mb-1" for="message">Requirements</label>
+<textarea class="w-full bg-surface-container-low border border-outline-variant rounded-md px-4 py-2 focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all h-32 resize-none" id="message" placeholder="Briefly describe your security needs..."></textarea>
+</div>
+<button class="w-full bg-primary text-white font-label-bold py-3 rounded-md hover:bg-primary-container transition-colors shadow-sm active:scale-95 flex items-center justify-center gap-2" type="button" onclick="sendQuoteToWhatsApp()">
+<span class="material-symbols-outlined"></span>
+Send via WhatsApp
+</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+
+<script>
+function sendQuoteToWhatsApp() {
+  const name = document.getElementById('name').value.trim();
+  const phone = document.getElementById('phone').value.trim();
+  const service = document.getElementById('service').value;
+  const message = document.getElementById('message').value.trim();
+  
+  if (!name || !phone || !message) {
+    alert('Please fill in all fields: Name, Phone Number, and Requirements');
+    return;
+  }
+  
+  const whatsappNumber = '919893895365';
+  const whatsappMessage = `Hello Sahil Security,\n\nI would like to request a quote for your services.\n\n📋 *Details:*\n👤 Name: ${name}\n📞 Phone: ${phone}\n🛡️ Service: ${service}\n📝 Requirements: ${message}`;
+  
+  const encodedMessage = encodeURIComponent(whatsappMessage);
+  const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
+  
+  window.open(whatsappURL, '_blank');
+}
+</script>
+
+<!-- Company Information Section -->
+<section class="py-section-gap-md bg-surface" id="company-info">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+<div class="text-center mb-12">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-4">Company Information</h2>
+<div class="w-24 h-1 bg-primary mx-auto rounded-full mb-6"></div>
+</div>
+
+<!-- Company Details Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+  <!-- Company Name & Nature -->
+  <div class="bg-white rounded-xl shadow-md border border-outline-variant/30 p-6 hover:shadow-lg transition-shadow">
+    <div class="flex items-center gap-3 mb-4">
+      <div class="bg-primary/10 p-3 rounded-full">
+        <span class="material-symbols-outlined text-primary">business</span>
+      </div>
+      <h3 class="font-headline-sm text-on-surface">Company Details</h3>
+    </div>
+    <div class="space-y-4">
+      <div>
+        <p class="font-label-bold text-xs text-on-surface-variant uppercase tracking-wider mb-1">Company Name</p>
+        <p class="font-body-md text-body-md text-on-surface">Sahil Security Service Pvt. Ltd.</p>
+      </div>
+      <div>
+        <p class="font-label-bold text-xs text-on-surface-variant uppercase tracking-wider mb-1">Nature of Business</p>
+        <p class="font-body-md text-body-md text-on-surface">Security Services, Manpower Outsourcing & Housekeeping</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tax & Registration Details -->
+  <div class="bg-white rounded-xl shadow-md border border-outline-variant/30 p-6 hover:shadow-lg transition-shadow">
+    <div class="flex items-center gap-3 mb-4">
+      <div class="bg-primary/10 p-3 rounded-full">
+        <span class="material-symbols-outlined text-primary">account_balance</span>
+      </div>
+      <h3 class="font-headline-sm text-on-surface">Tax Details</h3>
+    </div>
+    <div class="space-y-4">
+      <div>
+        <p class="font-label-bold text-xs text-on-surface-variant uppercase tracking-wider mb-1">PAN</p>
+        <p class="font-body-md text-body-md text-on-surface font-mono">AAYCS7624R</p>
+      </div>
+      <div>
+        <p class="font-label-bold text-xs text-on-surface-variant uppercase tracking-wider mb-1">GST</p>
+        <p class="font-body-md text-body-md text-on-surface font-mono">23AAYCS7624R1Z</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Employee Welfare Details -->
+  <div class="bg-white rounded-xl shadow-md border border-outline-variant/30 p-6 hover:shadow-lg transition-shadow">
+    <div class="flex items-center gap-3 mb-4">
+      <div class="bg-primary/10 p-3 rounded-full">
+        <span class="material-symbols-outlined text-primary">health_and_safety</span>
+      </div>
+      <h3 class="font-headline-sm text-on-surface">Welfare Details</h3>
+    </div>
+    <div class="space-y-4">
+      <div>
+        <p class="font-label-bold text-xs text-on-surface-variant uppercase tracking-wider mb-1">ESIC</p>
+        <p class="font-body-md text-body-md text-on-surface font-mono">81000286340001018</p>
+      </div>
+      <div>
+        <p class="font-label-bold text-xs text-on-surface-variant uppercase tracking-wider mb-1">EPF</p>
+        <p class="font-body-md text-body-md text-on-surface font-mono">OMPSGRI6633740000</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Certification & Licensing -->
+  <div class="bg-white rounded-xl shadow-md border border-outline-variant/30 p-6 hover:shadow-lg transition-shadow">
+    <div class="flex items-center gap-3 mb-4">
+      <div class="bg-primary/10 p-3 rounded-full">
+        <span class="material-symbols-outlined text-primary">verified</span>
+      </div>
+      <h3 class="font-headline-sm text-on-surface">Certifications</h3>
+    </div>
+    <div class="space-y-4">
+      <div>
+        <p class="font-label-bold text-xs text-on-surface-variant uppercase tracking-wider mb-1">ISO Certification</p>
+        <p class="font-body-md text-body-md text-on-surface font-mono">AQC2103395</p>
+      </div>
+      <div>
+        <p class="font-label-bold text-xs text-on-surface-variant uppercase tracking-wider mb-1">ISO Standard</p>
+        <p class="font-body-md text-body-md text-on-surface">ISO 9001:2015</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- PASARA License -->
+  <div class="bg-white rounded-xl shadow-md border border-outline-variant/30 p-6 hover:shadow-lg transition-shadow">
+    <div class="flex items-center gap-3 mb-4">
+      <div class="bg-primary/10 p-3 rounded-full">
+        <span class="material-symbols-outlined text-primary">badge</span>
+      </div>
+      <h3 class="font-headline-sm text-on-surface">Licensing</h3>
+    </div>
+    <div class="space-y-4">
+      <div>
+        <p class="font-label-bold text-xs text-on-surface-variant uppercase tracking-wider mb-1">PASARA Registration</p>
+        <p class="font-body-md text-body-md text-on-surface">Licensed (MP & Chhattisgarh)</p>
+      </div>
+      <div>
+        <p class="font-label-bold text-xs text-on-surface-variant uppercase tracking-wider mb-1">Coverage</p>
+        <p class="font-body-md text-body-md text-on-surface">Madhya Pradesh & Chhattisgarh</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Compliance Status -->
+  <div class="bg-white rounded-xl shadow-md border border-outline-variant/30 p-6 hover:shadow-lg transition-shadow">
+    <div class="flex items-center gap-3 mb-4">
+      <div class="bg-primary/10 p-3 rounded-full">
+        <span class="material-symbols-outlined text-primary">check_circle</span>
+      </div>
+      <h3 class="font-headline-sm text-on-surface">Compliance</h3>
+    </div>
+    <div class="space-y-3">
+      <div class="flex items-start gap-2">
+        <span class="material-symbols-outlined text-primary text-sm mt-0.5" style="font-variation-settings:'FILL' 1;">check_circle</span>
+        <p class="font-body-md text-body-md text-on-surface">All statutory compliances</p>
+      </div>
+      <div class="flex items-start gap-2">
+        <span class="material-symbols-outlined text-primary text-sm mt-0.5" style="font-variation-settings:'FILL' 1;">check_circle</span>
+        <p class="font-body-md text-body-md text-on-surface">Regular audits & inspections</p>
+      </div>
+      <div class="flex items-start gap-2">
+        <span class="material-symbols-outlined text-primary text-sm mt-0.5" style="font-variation-settings:'FILL' 1;">check_circle</span>
+        <p class="font-body-md text-body-md text-on-surface">Full government compliance</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-on-background dark:bg-on-tertiary-fixed w-full pt-stack-lg pb-stack-md border-t border-secondary-container/10">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter max-w-container-max mx-auto px-margin-mobile md:px-gutter mb-12">
+<div class="col-span-1 md:col-span-2">
+<div class="flex items-center gap-3 mb-6">
+<div class="font-display-lg-mobile text-2xl font-bold text-white tracking-tight">
+                        SAHIL SECURITY
+                    </div>
+</div>
+<p class="font-body-md text-body-md text-surface-container-low mb-6 max-w-md">
+                    Complete Security &amp; Manpower Solutions. Protecting your assets with unwavering reliability and elite professional standards since 1990.
+                </p>
+</div>
+<div>
+<h4 class="text-white font-label-bold text-label-bold mb-4 uppercase tracking-wider">Legal Details</h4>
+<ul class="space-y-3 font-body-md text-body-md text-surface-variant/70">
+<li class="hover:text-primary-fixed transition-colors cursor-pointer">PAN: AAYCS7624R</li>
+<li class="hover:text-primary-fixed transition-colors cursor-pointer">GST: 23AAYCS7624R</li>
+<li class="hover:text-primary-fixed transition-colors cursor-pointer">ISO: AQC2103395</li>
+</ul>
+</div>
+<div>
+<h4 class="text-white font-label-bold text-label-bold mb-4 uppercase tracking-wider">Links</h4>
+<ul class="space-y-3 font-body-md text-body-md text-surface-variant/70">
+<li><a class="hover:text-primary-fixed transition-colors" href="#home">Home</a></li>
+<li><a class="hover:text-primary-fixed transition-colors" href="#services">Services</a></li>
+<li><a class="hover:text-primary-fixed transition-colors" href="#gallery">Gallery</a></li>
+<li><a class="hover:text-primary-fixed transition-colors" href="#company-info">Company Info</a></li>
+<li class="hover:text-primary-fixed transition-colors cursor-pointer" onclick="document.getElementById('privacyModal').classList.remove('hidden')">Privacy Policy</li>
+</ul>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter pt-8 border-t border-white/10 text-center">
+<p class="font-body-md text-body-md text-surface-container-low opacity-60">
+                © <script>document.write(new Date().getFullYear())</script>
+                Sahil Security Service Pvt. Ltd. All Rights Reserved. |
+                ISO 9001:2015 Certified. |
+                Designed & Developed by
+                <a href="https://shrivastavwebstudio.shop/" target="_blank" rel="noopener noreferrer" class="text-primary-fixed hover:text-white transition-colors underline">
+                  Shrivastav Web Studio
+                </a>
+            </p>
+</div>
+</footer>
+
+<!-- Privacy Policy Modal -->
+<div id="privacyModal" class="hidden fixed inset-0 bg-black/50 flex items-center justify-center z-50 p-4">
+<div class="bg-white rounded-2xl shadow-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto">
+<div class="sticky top-0 bg-primary text-white p-6 flex items-center justify-between">
+<h2 class="font-headline-md text-2xl">Privacy Policy</h2>
+<button onclick="document.getElementById('privacyModal').classList.add('hidden')" class="text-white hover:bg-primary-container p-2 rounded-full transition-colors">
+<span class="material-symbols-outlined text-2xl">close</span>
+</button>
+</div>
+
+<div class="p-8 space-y-6">
+<div>
+<h3 class="font-headline-sm text-on-surface mb-3 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">info</span>
+Data Protection & Privacy
+</h3>
+<p class="font-body-md text-on-surface-variant">We are committed to protecting your personal data and respecting your privacy. All information provided is handled with utmost confidentiality and used solely for security service delivery.</p>
+</div>
+
+<div>
+<h3 class="font-headline-sm text-on-surface mb-3 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">security</span>
+Data Security Measures
+</h3>
+<ul class="space-y-2 font-body-md text-on-surface-variant">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-sm mt-0.5">check_circle</span>
+<span>Encrypted storage of client information</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-sm mt-0.5">check_circle</span>
+<span>Restricted access to authorized personnel only</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-sm mt-0.5">check_circle</span>
+<span>Regular security audits and compliance checks</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-sm mt-0.5">check_circle</span>
+<span>ISO 9001:2015 certified data handling procedures</span>
+</li>
+</ul>
+</div>
+
+<div>
+<h3 class="font-headline-sm text-on-surface mb-3 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">privacy_tip</span>
+Information Collection
+</h3>
+<p class="font-body-md text-on-surface-variant">We collect only essential information required for service delivery, including contact details, property information, and security requirements. This data is never shared with third parties without explicit consent.</p>
+</div>
+
+<div>
+<h3 class="font-headline-sm text-on-surface mb-3 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">gavel</span>
+Legal Compliance
+</h3>
+<ul class="space-y-2 font-body-md text-on-surface-variant">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-sm mt-0.5">check_circle</span>
+<span>Compliant with Information Technology Act, 2000</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-sm mt-0.5">check_circle</span>
+<span>PASARA License holder (MP & Chhattisgarh)</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-sm mt-0.5">check_circle</span>
+<span>Adherence to all Government of India regulations</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-primary text-sm mt-0.5">check_circle</span>
+<span>Regular statutory audits and compliance updates</span>
+</li>
+</ul>
+</div>
+
+<div>
+<h3 class="font-headline-sm text-on-surface mb-3 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">mail</span>
+Questions or Concerns?
+</h3>
+<p class="font-body-md text-on-surface-variant">For any questions regarding our privacy practices, please contact us at <strong>info@sahilsecurity.com</strong> or call <strong>+91 98765 43210</strong>.</p>
+</div>
+
+<div class="bg-primary/5 border border-primary/20 rounded-lg p-4">
+<p class="font-label-bold text-on-surface text-sm">Last Updated: August 2024</p>
+<p class="font-body-sm text-on-surface-variant text-sm">This Privacy Policy is subject to change as per regulatory requirements.</p>
+</div>
+</div>
+
+<div class="bg-surface-container-low p-6 flex gap-4">
+<button onclick="document.getElementById('privacyModal').classList.add('hidden')" class="flex-1 bg-primary text-white font-label-bold py-3 rounded-lg hover:bg-primary-container transition-colors">
+Accept & Close
+</button>
+</div>
+</div>
+</div>
+
+<!-- WhatsApp Floating Button -->
+<style>
+  .whatsapp-float {
+    position: fixed;
+    bottom: 30px;
+    right: 24px;
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .whatsapp-float a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 58px;
+    height: 58px;
+    background-color: #25D366;
+    border-radius: 50%;
+    box-shadow: 0 4px 20px rgba(37, 211, 102, 0.5);
+    animation: waPulse 2s ease-in-out infinite;
+    transition: transform 0.2s;
+  }
+
+  .whatsapp-float a:hover {
+    transform: scale(1.12);
+    animation: none;
+    box-shadow: 0 6px 28px rgba(37, 211, 102, 0.7);
+  }
+
+  @keyframes waPulse {
+    0%   { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.6); }
+    70%  { box-shadow: 0 0 0 14px rgba(37, 211, 102, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+  }
+
+  .whatsapp-float svg {
+    width: 32px;
+    height: 32px;
+    fill: #fff;
+  }
+
+  .wa-label {
+    background: #25D366;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 20px;
+    letter-spacing: 0.04em;
+    box-shadow: 0 2px 8px rgba(37,211,102,0.3);
+    white-space: nowrap;
+  }
+</style>
+
+<div class="whatsapp-float">
+  <a href="https://wa.me/919893895365?text=Hello%2C%20I%20am%20interested%20in%20your%20security%20services."
+     target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <!-- WhatsApp SVG Icon -->
+    <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+      <path d="M16 0C7.163 0 0 7.163 0 16c0 2.822.737 5.469 2.027 7.773L0 32l8.489-2.001A15.93 15.93 0 0 0 16 32c8.837 0 16-7.163 16-16S24.837 0 16 0zm0 29.2a13.14 13.14 0 0 1-6.694-1.832l-.48-.285-4.97 1.171 1.23-4.835-.314-.497A13.16 13.16 0 0 1 2.8 16C2.8 8.71 8.71 2.8 16 2.8S29.2 8.71 29.2 16 23.29 29.2 16 29.2zm7.2-9.847c-.394-.197-2.329-1.148-2.69-1.279-.362-.13-.625-.197-.888.197-.263.394-1.02 1.279-1.25 1.542-.23.263-.46.296-.854.099-.394-.197-1.663-.613-3.168-1.956-1.17-1.044-1.961-2.333-2.191-2.727-.23-.394-.025-.607.173-.803.177-.176.394-.46.591-.69.197-.23.263-.394.394-.657.131-.263.066-.493-.033-.69-.099-.197-.888-2.14-1.217-2.929-.32-.769-.645-.665-.888-.677l-.757-.013c-.263 0-.69.099-.1052.493-.362.394-1.382 1.35-1.382 3.293 0 1.943 1.415 3.821 1.612 4.084.197.263 2.784 4.25 6.746 5.961.943.407 1.678.65 2.251.832.946.3 1.807.258 2.488.157.759-.113 2.329-.952 2.658-1.872.33-.92.33-1.708.23-1.872-.098-.164-.362-.263-.756-.46z"/>
+    </svg>
+  </a>
+  <span class="wa-label">WhatsApp</span>
+</div>
+
+</body></html>
